@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hi, I'm Janindu De Silva
 
-<!--
-**janindudesilva/janindudesilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BSc (Hons) in Information Technology**  
+**Specialising in Artificial Intelligence**  
+Sri Lanka  
 
-Here are some ideas to get you started:
+I'm an IT undergraduate who enjoys building smart systems and solving real-world problems using AI and data-driven methods.  
+I like working with logic, patterns, and clean solutions — whether it's through code, analysis, or system design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 What I Work With
+
+**Programming:**  
+Python, Java, JavaScript  
+
+**Web:**  
+HTML, CSS  
+
+**Databases:**  
+MySQL  
+
+**Core Areas:**  
+- Artificial Intelligence  
+- Data Structures  
+- Computer Networks  
+- Discrete Mathematics  
+
+---
+
+## 🚀 What I'm Currently Doing
+
+- Learning advanced AI concepts  
+- Working on small projects to improve my skills  
+- Exploring real-world applications of machine learning  
+
+---
+
+## 📫 Contact
+
+**LinkedIn:** www.linkedin.com/in/janindudesilva  
+**Email:** janindudesilva10@gmail.com  
+**GitHub:** You're here  
